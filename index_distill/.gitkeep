@@ -1,0 +1,2 @@
+# L10 Distill-128 token index
+# Rebuild with: python encode_l10.py --index-dir index_distill --proj-method distill --proj-dim 128 --proj-weights distilled_proj_128.npz

@@ -1,0 +1,2 @@
+# L12 CLS single-vector flat index
+# Rebuild with: python generate_l12_cls_run.py --project-root .

@@ -1,0 +1,5 @@
+comparison,n_queries,mean_a,mean_b,delta_a_minus_b,ci95_low,ci95_high,contains_zero,bootstrap_p_two_sided_descriptive,win_rate_a,win_rate_b,tie_rate,std_delta_per_query
+Distill64 - L12_CLS_run,7405,0.649871,0.697979,-0.048109,-0.053920,-0.042092,False,0.000000,0.245510,0.385685,0.368805,0.264423
+Distill64 - Distill128,7405,0.649871,0.657414,-0.007543,-0.010324,-0.004699,False,0.000000,0.150439,0.180284,0.669278,0.122638
+Distill128 - Distill192,7405,0.657414,0.657476,-0.000062,-0.002335,0.002291,True,0.965800,0.128022,0.132478,0.739500,0.100059
+Distill64 - L12_FIXED_AGGREGATE_0.7238,7405,0.649871,0.723800,-0.073929,NA,NA,NA,NA,NA,NA,NA,NA

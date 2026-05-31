@@ -1,0 +1,2 @@
+# L10 PCA-128 token index
+# Rebuild with: python encode_l10.py --index-dir index --proj-method pca --proj-dim 128

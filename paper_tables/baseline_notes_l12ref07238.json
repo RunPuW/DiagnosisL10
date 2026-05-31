@@ -1,0 +1,6 @@
+{
+  "fixed_l12_cls_ndcg@10": 0.7238,
+  "fixed_l10_cls_ndcg@10": 0.0031,
+  "warning": "This script fixes the aggregate L12 CLS reference for paper-facing summary tables. It does not fabricate per-query L12 scores. Query-level paired analysis requires the actual run file corresponding to the selected L12 baseline.",
+  "recommended_wording": "L12 CLS is reported as 0.7238 following the layer-wise audit/literature-aligned reference protocol. Query-level paired analysis should be reported separately if it uses a regenerated L12 run with a different aggregate score."
+}

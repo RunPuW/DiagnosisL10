@@ -1,0 +1,10 @@
+{
+  "method": "paired bootstrap over queries",
+  "metric": "nDCG@10",
+  "n_boot": 10000,
+  "seed": 13,
+  "important_warning": "A paired bootstrap CI requires per-query scores from both systems. A fixed aggregate L12 value such as 0.7238 can be used in paper-facing main tables, but it cannot produce a valid paired CI unless the actual run file for that protocol is available.",
+  "missing_run_files": [],
+  "fixed_l12_aggregate": 0.7238,
+  "interpretation_rule": "If the 95% CI for a delta contains zero, do not claim a statistically reliable difference. For Distill64 vs Distill128, a CI crossing zero supports the claim that 64d is sufficient within the uncertainty of the evaluation."
+}

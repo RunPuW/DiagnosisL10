@@ -1,0 +1,13 @@
+# Minimal deps for the l10-retrieval project.
+#
+# Install PyTorch SEPARATELY with CUDA for your A100 (the plain PyPI wheel is
+# CPU-only on Windows and will NOT use the GPU). Pick the cuXXX matching your driver:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#
+# Then:
+#   pip install -r requirements.txt
+
+numpy
+scikit-learn
+transformers
+faiss-cpu

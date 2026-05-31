@@ -1,0 +1,9 @@
+{
+  "model": "C:\\Users\\vipuser\\Desktop\\l10-retrieval\\bge-base-en-v1.5",
+  "layer": 10,
+  "proj_dim": 192,
+  "doc_maxlen": 180,
+  "n_docs": 5233329,
+  "total_tokens": 349061162,
+  "avg_tokens": 66.69964032454294
+}

@@ -1,0 +1,102 @@
+# ===========================
+# Model weights (download separately)
+# ===========================
+bge-base-en-v1.5/*
+!bge-base-en-v1.5/.gitkeep
+*.safetensors
+*.bin
+*.onnx
+
+# ===========================
+# Large index files (rebuild with encode scripts)
+# ===========================
+index/*.faiss
+index/*.mmap
+index/*.npy
+index/*.npz
+index_distill/*.faiss
+index_distill/*.mmap
+index_distill/*.npy
+index_distill/*.npz
+index_distill_64/*.faiss
+index_distill_64/*.mmap
+index_distill_64/*.npy
+index_distill_64/*.npz
+index_distill_192/*.faiss
+index_distill_192/*.mmap
+index_distill_192/*.npy
+index_distill_192/*.npz
+index_l12_cls/*.faiss
+index_l12_cls/*.index
+index_l12_cls/*.mmap
+index_l12_cls/*.f16.mmap
+index_l12_cls/*.npy
+
+# Keep index metadata
+!index/meta.json
+!index_distill/meta.json
+!index_distill_64/meta.json
+!index_distill_192/meta.json
+!index_l12_cls/meta.json
+!index_l12_cls/n_docs.txt
+
+# ===========================
+# Run output files (large JSON)
+# ===========================
+runs/*
+!runs/.gitkeep
+run.json
+
+# ===========================
+# Dataset (download separately)
+# ===========================
+hotpotqa/corpus.jsonl
+hotpotqa/queries.jsonl
+hotpotqa/qrels/
+
+# Keep placeholder
+!hotpotqa/.gitkeep
+!hotpotqa/corpus.jsonl.gitkeep
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# ===========================
+# Project temp files
+# ===========================
+*.mmap
+distilled_proj_*.npz
+
+# ===========================
+# IDE
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Claude agent config
+# ===========================
+.claude/
+
+# ===========================
+# Logs (keep structure, exclude content)
+# ===========================
+logs/*.log

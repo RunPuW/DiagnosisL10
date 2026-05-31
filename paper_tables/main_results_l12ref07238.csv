@@ -1,0 +1,7 @@
+method,readout,dim,nprobe,tok_topk,max_cand,ndcg@10,recall@10,recall@100,recall@1000,storage_gib,seconds,source
+L10 CLS,single-vector CLS,768,-,-,-,0.0031,-,-,-,7.5,-,historical layer-wise audit reference
+PCA-128,token-level MaxSim,128,256,192,1024,0.4675,0.4897,0.6407,0.7510,83.2,9289.0,current full-corpus approximate multi-vector run
+Distill-64,token-level MaxSim,64,256,192,1024,0.6499,0.6702,0.7788,0.8078,41.6,4377.4,current full-corpus approximate multi-vector run
+Distill-128,token-level MaxSim,128,256,192,1024,0.6574,0.6818,0.7882,0.8184,83.2,9243.4,current full-corpus approximate multi-vector run
+Distill-192,token-level MaxSim,192,256,192,1024,0.6575,0.6801,0.7905,0.8188,124.8,11562.1,current full-corpus approximate multi-vector run
+L12 CLS,single-vector CLS,768,-,-,-,0.7238,-,-,-,7.5,-,fixed paper reference / literature-aligned baseline
